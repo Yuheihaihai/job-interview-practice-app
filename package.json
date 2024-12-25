@@ -9,15 +9,19 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "next": "15.1.2"
+    "@openai/realtime-api-beta": "github:openai/openai-realtime-api-beta",
+    "next": "13.4.12",
+    "next-auth": "4.23.1",
+    "next-translate": "^2.6.2",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
   },
   "devDependencies": {
-    "postcss": "^8",
-    "tailwindcss": "^3.4.1",
-    "eslint": "^9",
-    "eslint-config-next": "15.1.2",
-    "@eslint/eslintrc": "^3"
+    "@eslint/eslintrc": "3.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "8.45.0",
+    "eslint-config-next": "13.4.12",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17"
   }
 }

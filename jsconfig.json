@@ -1,7 +1,19 @@
 {
   "compilerOptions": {
+    // This ensures relative imports can be shortened
+    "baseUrl": ".",
     "paths": {
-      "@/*": ["./src/*"]
+      // Match your actual folder structure & naming
+      "@/components/*": ["components/*"],
+      "@/src/*": ["src/*"]
+      // Add more if needed
     }
-  }
+  },
+  "include": [
+    // Include all files that might use these imports
+    "pages",     
+    "components",
+    "src",
+    // etc.
+  ]
 }
