@@ -1,3 +1,4 @@
+//pages/api/create-ephemeral.js
 export default async function handler(req, res) {
     try {
       // サーバーが保持している標準のOpenAI APIキー
