@@ -1,3 +1,5 @@
+//pages/results.js
+
 import { useSession } from 'next-auth/react'
 import useTranslation from 'next-translate/useTranslation'
 
