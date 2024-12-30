@@ -1,4 +1,4 @@
-// src/pages/api/auth/signup.js
+//pages/api/auth/signup.js
 import { validateEmail, validatePassword } from '../../../src/lib/validateInput'
 import { hashPassword } from '../../../src/lib/bcrypt'
 import { connectToDb, User } from '../../../src/lib/mongodb'
