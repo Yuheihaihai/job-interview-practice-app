@@ -1,3 +1,5 @@
+//src/lib/bcrypt.js
+
 import bcrypt from 'bcryptjs'
 
 export async function hashPassword(password) {
